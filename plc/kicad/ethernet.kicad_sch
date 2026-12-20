@@ -7587,7 +7587,7 @@
 				)
 			)
 		)
-		(property "Value" "49"
+		(property "Value" "49.9"
 			(at 223.52 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7617,6 +7617,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 227.33 102.235 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
@@ -8612,7 +8621,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.2k"
+		(property "Value" "12.4k"
 			(at 100.965 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9405,7 +9414,7 @@
 				)
 			)
 		)
-		(property "Value" "49"
+		(property "Value" "49.9"
 			(at 228.6 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9435,6 +9444,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 232.41 78.105 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
@@ -10593,10 +10611,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "97b48662-1256-4a8b-8857-f5ffd057e952")
 		(property "Reference" "R120"
 			(at 109.22 153.67 0)
@@ -12126,7 +12144,7 @@
 				)
 			)
 		)
-		(property "Value" "49"
+		(property "Value" "49.9"
 			(at 220.345 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12156,6 +12174,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 224.155 78.105 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"
@@ -12683,7 +12710,7 @@
 				)
 			)
 		)
-		(property "Value" "49"
+		(property "Value" "49.9"
 			(at 214.63 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12713,6 +12740,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 218.44 102.235 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Description" "Resistor"

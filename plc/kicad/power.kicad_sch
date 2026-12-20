@@ -14662,7 +14662,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor 3k 5% 1W 2512"
 			(at 40.64 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -14673,7 +14673,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5270765"
+		(property "LCSC Part" ""
 			(at 40.64 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -15752,7 +15752,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7n"
+		(property "Value" "10n"
 			(at 132.08 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18655,7 +18655,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 105.41 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18903,7 +18903,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 130.81 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20062,7 +20062,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "100n"
 			(at 353.06 219.075 0)
 			(show_name no)
 			(do_not_autoplace no)
